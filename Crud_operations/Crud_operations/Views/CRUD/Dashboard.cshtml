@@ -1,0 +1,37 @@
+﻿@model List<Crud_operations.Models.Employee>
+
+<style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f6f9; color: #333; }
+    .header-container { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; border-bottom: 1px solid #e0e0e0; padding-bottom: 15px; }
+    h4 { margin: 0; font-weight: 600; color: #495057; font-size: 1.2rem; }
+    .btn-action { padding: 8px 16px; background-color: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 0.9rem; transition: background 0.2s; }
+    .btn-action:hover { background-color: #0056b3; color: white; }
+    .btn-outline { background-color: white; border: 1px solid #007bff; color: #007bff; margin-right: 10px; }
+    .btn-outline:hover { background-color: #007bff; color: white; }
+
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+    .profile-card { background: white; padding: 20px; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); border-left: 4px solid #007bff; }
+    .profile-card p { margin: 5px 0; font-size: 0.9rem; color: #555; }
+    .profile-card strong { color: #222; font-weight: 600; }
+</style>
+
+<div class="header-container">
+    <h4>Employee Service</h4>
+    <div>
+        <a href="@Url.Action("ViewAll", "CRUD")" class="btn-action btn-outline">View Directory</a>
+        <a href="@Url.Action("AddUser", "CRUD")" class="btn-action">+ New Employee</a>
+    </div>
+</div>
+
+<h5 style="color:#666; margin-bottom:15px; font-size:1rem;">Recently Onboarded</h5>
+
+<div class="stats-grid">
+    @foreach (var item in Model)
+    {
+        <div class="profile-card">
+            <p style="font-size:1.1rem; margin-bottom:10px;"><strong>@item.EmpName</strong></p>
+            <p>@item.Designation.DesignationName</p>
+            <p style="color:#888; font-size:0.8rem;">Joined: @item.Dateofjoining.ToShortDateString()</p>
+        </div>
+    }
+</div>

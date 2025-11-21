@@ -1,0 +1,6 @@
+E:\CRUD\Dllproject\Dllproject\bin\Debug\Dllproject.dll
+E:\CRUD\Dllproject\Dllproject\bin\Debug\Dllproject.pdb
+E:\CRUD\Dllproject\Dllproject\obj\Debug\Dllproject.csproj.AssemblyReference.cache
+E:\CRUD\Dllproject\Dllproject\obj\Debug\Dllproject.csproj.CoreCompileInputs.cache
+E:\CRUD\Dllproject\Dllproject\obj\Debug\Dllproject.dll
+E:\CRUD\Dllproject\Dllproject\obj\Debug\Dllproject.pdb

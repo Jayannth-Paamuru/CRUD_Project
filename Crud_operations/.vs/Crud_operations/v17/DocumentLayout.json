@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\CRUD\\Crud_operations\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|e:\\crud\\crud_operations\\crud_operations\\views\\crud\\adduser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|solutionrelative:crud_operations\\views\\crud\\adduser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|e:\\crud\\crud_operations\\crud_operations\\controllers\\crudcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|solutionrelative:crud_operations\\controllers\\crudcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|e:\\crud\\crud_operations\\crud_operations\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|solutionrelative:crud_operations\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|e:\\crud\\crud_operations\\crud_operations\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|solutionrelative:crud_operations\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|e:\\crud\\crud_operations\\crud_operations\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|solutionrelative:crud_operations\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|e:\\crud\\crud_operations\\crud_operations\\views\\crud\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|solutionrelative:crud_operations\\views\\crud\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|e:\\crud\\crud_operations\\crud_operations\\views\\crud\\seemore.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|solutionrelative:crud_operations\\views\\crud\\seemore.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|e:\\crud\\crud_operations\\crud_operations\\views\\crud\\viewall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|solutionrelative:crud_operations\\views\\crud\\viewall.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|e:\\crud\\crud_operations\\crud_operations\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|solutionrelative:crud_operations\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|e:\\crud\\crud_operations\\crud_operations\\views\\crud\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|solutionrelative:crud_operations\\views\\crud\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|e:\\crud\\crud_operations\\crud_operations\\models\\designation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|solutionrelative:crud_operations\\models\\designation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|e:\\crud\\crud_operations\\crud_operations\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BA852F-B21F-4D28-8B79-D7F63721DE6E}|Crud_operations\\Crud_operations.csproj|solutionrelative:crud_operations\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 138,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\CRUD\\Crud_operations\\Crud_operations\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Crud_operations\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\CRUD\\Crud_operations\\Crud_operations\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Crud_operations\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T06:05:00.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\CRUD\\Crud_operations\\Crud_operations\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Crud_operations\\Models\\ErrorViewModel.cs",
+              "ToolTip": "E:\\CRUD\\Crud_operations\\Crud_operations\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Crud_operations\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:19:04.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Department.cs",
+              "DocumentMoniker": "E:\\CRUD\\Crud_operations\\Crud_operations\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "Crud_operations\\Models\\Department.cs",
+              "ToolTip": "E:\\CRUD\\Crud_operations\\Crud_operations\\Models\\Department.cs",
+              "RelativeToolTip": "Crud_operations\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:19:01.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Designation.cs",
+              "DocumentMoniker": "E:\\CRUD\\Crud_operations\\Crud_operations\\Models\\Designation.cs",
+              "RelativeDocumentMoniker": "Crud_operations\\Models\\Designation.cs",
+              "ToolTip": "E:\\CRUD\\Crud_operations\\Crud_operations\\Models\\Designation.cs",
+              "RelativeToolTip": "Crud_operations\\Models\\Designation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:18:59.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\CRUD\\Crud_operations\\Crud_operations\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Crud_operations\\Models\\Employee.cs",
+              "ToolTip": "E:\\CRUD\\Crud_operations\\Crud_operations\\Models\\Employee.cs",
+              "RelativeToolTip": "Crud_operations\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:18:52.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "E:\\CRUD\\Crud_operations\\Crud_operations\\Views\\CRUD\\Update.cshtml",
+              "RelativeDocumentMoniker": "Crud_operations\\Views\\CRUD\\Update.cshtml",
+              "ToolTip": "E:\\CRUD\\Crud_operations\\Crud_operations\\Views\\CRUD\\Update.cshtml",
+              "RelativeToolTip": "Crud_operations\\Views\\CRUD\\Update.cshtml",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAqwHcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T11:42:07.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddUser.cshtml",
+              "DocumentMoniker": "E:\\CRUD\\Crud_operations\\Crud_operations\\Views\\CRUD\\AddUser.cshtml",
+              "RelativeDocumentMoniker": "Crud_operations\\Views\\CRUD\\AddUser.cshtml",
+              "ToolTip": "E:\\CRUD\\Crud_operations\\Crud_operations\\Views\\CRUD\\AddUser.cshtml",
+              "RelativeToolTip": "Crud_operations\\Views\\CRUD\\AddUser.cshtml",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAYwHwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T11:33:30.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SeeMore.cshtml",
+              "DocumentMoniker": "E:\\CRUD\\Crud_operations\\Crud_operations\\Views\\CRUD\\SeeMore.cshtml",
+              "RelativeDocumentMoniker": "Crud_operations\\Views\\CRUD\\SeeMore.cshtml",
+              "ToolTip": "E:\\CRUD\\Crud_operations\\Crud_operations\\Views\\CRUD\\SeeMore.cshtml",
+              "RelativeToolTip": "Crud_operations\\Views\\CRUD\\SeeMore.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T11:29:28.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ViewAll.cshtml",
+              "DocumentMoniker": "E:\\CRUD\\Crud_operations\\Crud_operations\\Views\\CRUD\\ViewAll.cshtml",
+              "RelativeDocumentMoniker": "Crud_operations\\Views\\CRUD\\ViewAll.cshtml",
+              "ToolTip": "E:\\CRUD\\Crud_operations\\Crud_operations\\Views\\CRUD\\ViewAll.cshtml",
+              "RelativeToolTip": "Crud_operations\\Views\\CRUD\\ViewAll.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAGoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T11:27:03.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "E:\\CRUD\\Crud_operations\\Crud_operations\\Views\\CRUD\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Crud_operations\\Views\\CRUD\\Dashboard.cshtml",
+              "ToolTip": "E:\\CRUD\\Crud_operations\\Crud_operations\\Views\\CRUD\\Dashboard.cshtml",
+              "RelativeToolTip": "Crud_operations\\Views\\CRUD\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T11:24:37.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\CRUD\\Crud_operations\\Crud_operations\\Program.cs",
+              "RelativeDocumentMoniker": "Crud_operations\\Program.cs",
+              "ToolTip": "E:\\CRUD\\Crud_operations\\Crud_operations\\Program.cs",
+              "RelativeToolTip": "Crud_operations\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T11:11:34.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CRUDController.cs",
+              "DocumentMoniker": "E:\\CRUD\\Crud_operations\\Crud_operations\\Controllers\\CRUDController.cs",
+              "RelativeDocumentMoniker": "Crud_operations\\Controllers\\CRUDController.cs",
+              "ToolTip": "E:\\CRUD\\Crud_operations\\Crud_operations\\Controllers\\CRUDController.cs",
+              "RelativeToolTip": "Crud_operations\\Controllers\\CRUDController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T11:03:15.954Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

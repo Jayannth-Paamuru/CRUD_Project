@@ -1,0 +1,114 @@
+﻿@model List<Crud_operations.Models.Employee>
+
+<style>
+    .page-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .table-container {
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        overflow: hidden;
+    }
+
+    .table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.9rem;
+    }
+
+        .table th {
+            background-color: #f8f9fa;
+            text-align: left;
+            padding: 12px 15px;
+            font-weight: 600;
+            color: #495057;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        .table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+            color: #333;
+        }
+
+        .table tr:last-child td {
+            border-bottom: none;
+        }
+
+    .status-badge {
+        padding: 4px 8px;
+        border-radius: 12px;
+        font-size: 0.75rem;
+        font-weight: 600;
+    }
+
+    .status-project {
+        background-color: #e3f2fd;
+        color: #0d47a1;
+    }
+
+    .status-bench {
+        background-color: #ffebee;
+        color: #c62828;
+    }
+
+    .status-training {
+        background-color: #e8f5e9;
+        color: #1b5e20;
+    }
+
+    .action-link {
+        color: #007bff;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+        .action-link:hover {
+            text-decoration: underline;
+        }
+</style>
+
+<div class="page-header">
+    <h4 style="margin:0; color:#444;">Employee Directory</h4>
+    <a href="@Url.Action("AddUser", "CRUD")" class="btn-action" style="padding: 8px 15px; background: #28a745; color: white; border-radius: 4px; text-decoration: none;">+ Add New</a>
+    <a href="@Url.Action("dashboard", "CRUD")" class="btn-action" style="padding: 8px 15px; background: #28a745; color: white; border-radius: 4px; text-decoration: none;">HOME</a>
+</div>
+
+<div class="table-container">
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Email</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td><strong>@item.EmpName</strong></td>
+                    <td>@item.Department.DepartmentName</td>
+                    <td>@item.Designation.DesignationName</td>
+                    <td>
+                        <span class="status-badge @(item.Currentstatus == "Project" ? "status-project" : (item.Currentstatus == "Bench" ? "status-bench" : "status-training"))">
+                            @item.Currentstatus
+                        </span>
+                    </td>
+                    <td>@item.Email</td>
+                    <td>
+                        <a href="@Url.Action("SeeMore", "CRUD", new { id = item.EmpId })" class="action-link">Details</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

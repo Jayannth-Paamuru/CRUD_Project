@@ -1,0 +1,216 @@
+﻿@model Crud_operations.Models.Employee
+
+<style>
+    .form-card {
+        max-width: 750px;
+        margin: 0 auto;
+        background: white;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    .form-title {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 20px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .form-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .form-group {
+        margin-bottom: 15px;
+    }
+
+        .form-group.full-width {
+            grid-column: span 2;
+        }
+
+    label {
+        display: block;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: #555;
+        margin-bottom: 6px;
+    }
+
+ 
+    input, select {
+        width: 100%;
+        padding: 9px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        font-size: 0.9rem;
+        transition: border 0.2s;
+    }
+
+        input:focus, select:focus {
+            border-color: #007bff;
+            outline: none;
+        }
+
+    .text-danger {
+        color: #dc3545;
+        font-size: 0.8rem;
+        margin-top: 4px;
+        display: block;
+    }
+
+    .input-validation-error {
+        border-color: #dc3545;
+    }
+
+    .btn-save {
+        width: 100%;
+        padding: 10px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        font-size: 1rem;
+        cursor: pointer;
+        margin-top: 10px;
+        transition: background 0.3s;
+    }
+
+
+    .btn-home {
+        
+        display: inline-block; 
+        padding: 8px 16px;
+        
+        background-color: green;
+        color: white;
+        border-radius: 4px;
+        text-decoration: none;
+        
+        font-weight: 500;
+    }
+
+</style>
+<script>
+    function validation()
+    {
+        let name = document.getElementById("empname")
+        let errormes = document.getElementById("error")
+        let nameValue = name.value.trim();
+
+        if (nameValue === "")
+        {
+            console.error("Name is requried")
+            errormes.textContent = "Nmae is required"
+            errormes.style.display="block"
+        }
+        else{
+            errormes.textContent=" "
+            errormes.style.display = "none"
+        }
+    }
+</script>
+
+<div class="form-card">
+    <div class="form-title">New Employee Registration</div>
+
+    <form method="post" action="@Url.Action("AddUser", "CRUD")">
+        <div class="form-grid">
+            <div class="form-group">
+                <label asp-for="EmpName"></label>
+                <input asp-for="EmpName" id="empname" onblur="validation()" />
+                @* <span asp-validation-for="EmpName" class="text-danger"></span> *@
+                <span id="error" style="color: red; display: none;"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Email"></label>
+                <input asp-for="Email"  />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Phonenumber"></label>
+                <input asp-for="Phonenumber" />
+                <span asp-validation-for="Phonenumber" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DateofBirth"></label>
+                <input asp-for="DateofBirth" type="date" />
+                <span asp-validation-for="DateofBirth" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label>Gender</label> <div style="display:flex; gap: 20px;">
+
+                    <label>
+                        <input type="radio" asp-for="Gender" value="Male" style="width: auto;" />
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio" asp-for="Gender" value="Female" style="width: auto;" />
+                        Female
+                    </label>
+
+                </div>
+                <span asp-validation-for="Gender" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ResidencyAddress"></label>
+                <input asp-for="ResidencyAddress" />
+                <span asp-validation-for="ResidencyAddress" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Altemail"></label>
+                <input asp-for="Altemail" />
+                <span asp-validation-for="Altemail" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="AltPhonenumber"></label>
+                <input asp-for="AltPhonenumber" />
+                <span asp-validation-for="AltPhonenumber" class="text-danger"></span>
+            </div>
+
+            <div class="form-group full-width" style="border-top:1px solid; margin-top:10px; padding-top:15px;">
+                <label style="color:#007bff;">Professional Details</label>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Departmentid"></label>
+                <select asp-for="Departmentid" asp-items="ViewBag.DeptList">
+                    <option value="">Select Department...</option>
+                </select>
+                <span asp-validation-for="Departmentid" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Designationid"></label>
+                <select asp-for="Designationid" asp-items="ViewBag.DesgList">
+                    <option value="">Select Role...</option>
+                </select>
+                <span asp-validation-for="Designationid" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Currentstatus"></label>
+                <select asp-for="Currentstatus" asp-items="ViewBag.StatusList">
+                    <option value="">Select Status...</option>
+                </select>
+                <span asp-validation-for="Currentstatus" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Dateofjoining"></label>
+                <input asp-for="Dateofjoining" type="date" />
+                <span asp-validation-for="Dateofjoining" class="text-danger"></span>
+            </div>
+        </div>
+
+        <button type="submit" class="btn-save">Create Profile</button>
+        
+        <a href="@Url.Action("dashboard", "CRUD")" class="btn-home">
+            < Back to Dashboard
+        </a>
+    </form>
+</div>

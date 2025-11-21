@@ -1,0 +1,101 @@
+﻿@model Crud_operations.Models.Employee
+
+<style>
+    .detail-card {
+        max-width: 600px;
+        margin: 30px auto;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        overflow: hidden;
+    }
+
+    .detail-header {
+        background: linear-gradient(135deg, #007bff, #0056b3);
+        padding: 25px;
+        color: white;
+        text-align: center;
+    }
+
+        .detail-header h2 {
+            margin: 0;
+            font-size: 1.5rem;
+        }
+
+        .detail-header p {
+            margin: 5px 0 0;
+            opacity: 0.9;
+            font-size: 0.9rem;
+        }
+
+    .detail-body {
+        padding: 25px;
+    }
+
+    .info-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 12px 0;
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+    .info-label {
+        color: #666;
+        font-size: 0.9rem;
+    }
+
+    .info-value {
+        color: #333;
+        font-weight: 600;
+        font-size: 0.95rem;
+    }
+
+    .action-footer {
+        padding: 20px 25px;
+        background: #f8f9fa;
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+    }
+
+    .btn-edit {
+        background: #ffc107;
+        color: #333;
+        padding: 8px 20px;
+        text-decoration: none;
+        border-radius: 4px;
+        font-weight: 500;
+    }
+
+    .btn-delete {
+        background: #dc3545;
+        color: white;
+        padding: 8px 20px;
+        text-decoration: none;
+        border-radius: 4px;
+        font-weight: 500;
+    }
+</style>
+
+<div class="detail-card">
+    <div class="detail-header">
+        <h2>@Model.EmpName</h2>
+        <p>@Model.Designation.DesignationName • @Model.Department.DepartmentName</p>
+    </div>
+
+    <div class="detail-body">
+        <div class="info-row"><span class="info-label">Employee ID</span> <span class="info-value">#@Model.EmpId</span></div>
+        <div class="info-row"><span class="info-label">Email</span> <span class="info-value">@Model.Email</span></div>
+        <div class="info-row"><span class="info-label">Phone</span> <span class="info-value">@Model.Phonenumber</span></div>
+        <div class="info-row"><span class="info-label">Alternate Email</span> <span class="info-value">@Model.Altemail</span></div>
+        <div class="info-row"><span class="info-label">Alternate Phone</span> <span class="info-value">@Model.AltPhonenumber</span></div>
+        <div class="info-row"><span class="info-label">Status</span> <span class="info-value">@Model.Currentstatus</span></div>
+        <div class="info-row"><span class="info-label">Address</span> <span class="info-value">@Model.ResidencyAddress</span></div>
+        <div class="info-row"><span class="info-label">Joined</span> <span class="info-value">@Model.Dateofjoining.ToShortDateString()</span></div>
+    </div>
+
+    <div class="action-footer">
+        <a href="@Url.Action("Update", "CRUD", new { id = Model.EmpId })" class="btn-edit">Edit</a>
+        <a href="@Url.Action("Delete", "CRUD", new { id = Model.EmpId })" class="btn-delete" onclick="return confirm('Permanently delete this profile?');">Delete</a>
+    </div>
+</div>
